@@ -1,7 +1,7 @@
-package com.thevitya.hbmlodestar.main;
+package com.thevitya.ntmlodestar.main;
 
-import com.thevitya.hbmlodestar.Config;
-import com.thevitya.hbmlodestar.Tags;
+import com.thevitya.ntmlodestar.Config;
+import com.thevitya.ntmlodestar.Tags;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -16,10 +16,10 @@ import cpw.mods.fml.common.event.FMLServerStartingEvent;
 @Mod(modid = MainRegistry.MODID, version = Tags.VERSION, name = "NTM: Lodestar", acceptedMinecraftVersions = "[1.7.10]", dependencies = "required-after:hbm")
 public class MainRegistry {
 
-    public static final String MODID = "hbmlodestar";
+    public static final String MODID = "ntmlodestar";
     public static final Logger LOG = LogManager.getLogger(MODID);
 
-    @SidedProxy(clientSide = "com.thevitya.hbmlodestar.main.ClientProxy", serverSide = "com.thevitya.hbmlodestar.main.CommonProxy")
+    @SidedProxy(clientSide = "com.thevitya.ntmlodestar.main.ClientProxy", serverSide = "com.thevitya.ntmlodestar.main.CommonProxy")
     public static CommonProxy proxy;
 
     @Mod.EventHandler

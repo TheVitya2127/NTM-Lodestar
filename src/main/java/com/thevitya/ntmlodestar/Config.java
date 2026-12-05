@@ -1,4 +1,4 @@
-package com.thevitya.hbmlodestar;
+package com.thevitya.ntmlodestar;
 
 import java.io.File;
 
