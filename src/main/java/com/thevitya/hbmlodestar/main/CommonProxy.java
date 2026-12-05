@@ -1,5 +1,8 @@
 package com.thevitya.hbmlodestar.main;
 
+import com.thevitya.hbmlodestar.Config;
+import com.thevitya.hbmlodestar.Tags;
+
 import cpw.mods.fml.common.event.FMLInitializationEvent;
 import cpw.mods.fml.common.event.FMLPostInitializationEvent;
 import cpw.mods.fml.common.event.FMLPreInitializationEvent;

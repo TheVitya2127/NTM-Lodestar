@@ -1,5 +1,8 @@
 package com.thevitya.hbmlodestar.main;
 
+import com.thevitya.hbmlodestar.Config;
+import com.thevitya.hbmlodestar.Tags;
+
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 

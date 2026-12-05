@@ -2,7 +2,12 @@
 
 repositories {
 	maven {
-				name "NTM Releases"
-				url "https://maven.ntmr.dev/releases"
-		}
+		name "NTM Releases"
+		url "https://maven.ntmr.dev/releases"
+	}
+
+	maven {
+		name "NTM Proxy"
+		url "https://maven.ntmr.dev/proxy"
+	}
 }
