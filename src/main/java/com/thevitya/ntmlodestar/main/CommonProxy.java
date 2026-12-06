@@ -2,6 +2,7 @@ package com.thevitya.ntmlodestar.main;
 
 import com.thevitya.ntmlodestar.Config;
 import com.thevitya.ntmlodestar.Tags;
+import com.thevitya.ntmlodestar.items.ModItems;
 
 import cpw.mods.fml.common.event.FMLInitializationEvent;
 import cpw.mods.fml.common.event.FMLPostInitializationEvent;
@@ -14,6 +15,9 @@ public class CommonProxy {
     // GameRegistry." (Remove if not needed)
     public void preInit(FMLPreInitializationEvent event) {
         Config.synchronizeConfiguration(event.getSuggestedConfigurationFile());
+
+        ModItems.init();
+        ModItems.register();
 
         MainRegistry.LOG.info(Config.greeting);
         MainRegistry.LOG.info("NTM: Lodestar Version " + Tags.VERSION);

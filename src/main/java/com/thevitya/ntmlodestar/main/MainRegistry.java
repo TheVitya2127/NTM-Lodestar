@@ -1,6 +1,6 @@
 package com.thevitya.ntmlodestar.main;
 
-import com.thevitya.ntmlodestar.Config;
+//import com.thevitya.ntmlodestar.Config;
 import com.thevitya.ntmlodestar.Tags;
 
 import org.apache.logging.log4j.LogManager;
